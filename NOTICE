@@ -12,6 +12,8 @@ skills/tool-note-and-vote.
 Added by Anna Podobrazhnykh, also under the Apache License, Version 2.0:
 skills/diamond-navigator, skills/stage-*, skills/final-critic,
 skills/tool-research-design, skills/tool-interview-guide,
-skills/tool-synthetic-interviews, skills/tool-interview-critique,
+skills/tool-synthetic-interviews, skills/tool-synthetic-survey,
+skills/tool-synthetic-cards, skills/tool-synthetic-respondent,
+skills/tool-synthetic-interviewer, skills/tool-interview-critique,
 skills/tool-interview-synthesis, skills/tool-survey-check,
 skills/tool-assumptions, skills/tool-experiment-design, AGENTS.md, README.md.
