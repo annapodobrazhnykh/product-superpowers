@@ -14,7 +14,7 @@ The skill files are written in Russian. The agent replies in whatever language y
 - **A four-stage route** with human sign-off after every step: Idea → Opportunity Discovery → Solution Discovery → Delivery.
 - **Two routes.** Improving a live product goes through the funnel. A new initiative goes through market and niche. Small changes take a short path straight to an A/B test.
 - **Stage critics and a final critic** working from checklists: what is done, what is missing, what rests on an assumption.
-- **Research help:** the agent helps you plan and run user interviews, or runs synthetic interviews for a quick first pass.
+- **Research help:** the agent helps you plan and run user interviews, or runs synthetic interviews and surveys for a quick first pass.
 - **Plain language:** the agent explains in simple words and ends every step with a "What to decide now" block.
 
 ## Install
@@ -53,7 +53,7 @@ Besides the route, there are tools you can call at any point. They cover user re
 
 - One step at a time. After each step the agent shows the result and ends with "What to decide now".
 - If a step rests on assumptions, the agent offers a choice: test them or accept them and move on.
-- After an interview guide, the agent offers synthetic interviews when the audience can plausibly be simulated. They never count as confirmation.
+- After an interview guide or a survey, the agent offers a synthetic run when the audience can plausibly be simulated. Respondent cards are written by a blind agent, and respondents and the interviewer are separate agents that never see the hypothesis. The result is "accepted / not accepted by synthetic data" with a reliability rating and advice on whether a live check is needed. It never counts as confirmation.
 - A stage critic runs at the end of a stage, and only after you say yes.
 - You can come with a one-off request: "check my interview guide", "build a survey". The agent does just that.
 - If you enter mid-process ("build a prototype"), the agent asks up to five short questions about what was skipped. Say "skip" and it does what you asked.
