@@ -22,14 +22,14 @@ The skill files are written in Russian. The agent replies in whatever language y
 **Any agent** (Codex, Claude Code, Cursor and others) via the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```
-npx skills add annapodobrazhnykh/product-superpowers-v2
+npx skills add annapodobrazhnykh/product-superpowers
 ```
 
 **Claude Code**, as a plugin:
 
 ```
-/plugin marketplace add annapodobrazhnykh/product-superpowers-v2
-/plugin install triple-diamond@product-superpowers-v2
+/plugin marketplace add annapodobrazhnykh/product-superpowers
+/plugin install triple-diamond@product-superpowers
 ```
 
 **Ask your agent.** Give Claude or Codex the link to this repository and say: "Install this skill set into my project and put AGENTS.md in the project root."
