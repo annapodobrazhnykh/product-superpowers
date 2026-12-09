@@ -14,7 +14,8 @@ The skill files are written in Russian. The agent replies in whatever language y
 - **A four-stage route** with human sign-off after every step: Idea → Opportunity Discovery → Solution Discovery → Delivery.
 - **Two routes.** Improving a live product goes through the funnel. A new initiative goes through market and niche. Small changes take a short path straight to an A/B test.
 - **Stage critics and a final critic** working from checklists: what is done, what is missing, what rests on an assumption.
-- **Research help:** the agent helps you plan and run user interviews, or runs synthetic interviews and surveys for a quick first pass.
+- **Research help:** the agent helps you plan and run user interviews and surveys.
+- **Synthetic interviews and surveys** (`tool-synthetic-interviews`, `tool-synthetic-survey`, `tool-synthetic-cards`, `tool-synthetic-respondent`, `tool-synthetic-interviewer`). Not part of pm-skills. A quick first pass before live research: respondent cards are written by a blind agent from real quotes, respondents and the interviewer are separate agents that never see the hypothesis, survey answers are given in free text and coded by another agent, and shares are counted by a script. The result is "accepted / not accepted by synthetic data" with a reliability rating and advice on whether a live check is needed. It never counts as confirmation.
 - **Plain language:** the agent explains in simple words and ends every step with a "What to decide now" block.
 
 ## Install
@@ -22,14 +23,14 @@ The skill files are written in Russian. The agent replies in whatever language y
 **Any agent** (Codex, Claude Code, Cursor and others) via the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```
-npx skills add annapodobrazhnykh/product-superpowers-v2
+npx skills add annapodobrazhnykh/product-superpowers
 ```
 
 **Claude Code**, as a plugin:
 
 ```
-/plugin marketplace add annapodobrazhnykh/product-superpowers-v2
-/plugin install triple-diamond@product-superpowers-v2
+/plugin marketplace add annapodobrazhnykh/product-superpowers
+/plugin install triple-diamond@product-superpowers
 ```
 
 **Ask your agent.** Give Claude or Codex the link to this repository and say: "Install this skill set into my project and put AGENTS.md in the project root."
